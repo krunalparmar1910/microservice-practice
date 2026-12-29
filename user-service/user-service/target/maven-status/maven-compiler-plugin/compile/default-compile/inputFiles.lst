@@ -1,0 +1,11 @@
+D:\Krunal Parmar\Personal\MICROSERVICE_PRACTICE\LEARNWITH_KP_MICROSERVICE\user-service\user-service\src\main\java\com\microservice\user\config\ApiClient.java
+D:\Krunal Parmar\Personal\MICROSERVICE_PRACTICE\LEARNWITH_KP_MICROSERVICE\user-service\user-service\src\main\java\com\microservice\user\controller\UserDetailController.java
+D:\Krunal Parmar\Personal\MICROSERVICE_PRACTICE\LEARNWITH_KP_MICROSERVICE\user-service\user-service\src\main\java\com\microservice\user\entity\Hotel.java
+D:\Krunal Parmar\Personal\MICROSERVICE_PRACTICE\LEARNWITH_KP_MICROSERVICE\user-service\user-service\src\main\java\com\microservice\user\entity\Rating.java
+D:\Krunal Parmar\Personal\MICROSERVICE_PRACTICE\LEARNWITH_KP_MICROSERVICE\user-service\user-service\src\main\java\com\microservice\user\entity\UserDetails.java
+D:\Krunal Parmar\Personal\MICROSERVICE_PRACTICE\LEARNWITH_KP_MICROSERVICE\user-service\user-service\src\main\java\com\microservice\user\external\HotelClient.java
+D:\Krunal Parmar\Personal\MICROSERVICE_PRACTICE\LEARNWITH_KP_MICROSERVICE\user-service\user-service\src\main\java\com\microservice\user\external\RatingClient.java
+D:\Krunal Parmar\Personal\MICROSERVICE_PRACTICE\LEARNWITH_KP_MICROSERVICE\user-service\user-service\src\main\java\com\microservice\user\impl\UserDetailServiceImpl.java
+D:\Krunal Parmar\Personal\MICROSERVICE_PRACTICE\LEARNWITH_KP_MICROSERVICE\user-service\user-service\src\main\java\com\microservice\user\repository\UserDetailRepository.java
+D:\Krunal Parmar\Personal\MICROSERVICE_PRACTICE\LEARNWITH_KP_MICROSERVICE\user-service\user-service\src\main\java\com\microservice\user\service\UserDetailService.java
+D:\Krunal Parmar\Personal\MICROSERVICE_PRACTICE\LEARNWITH_KP_MICROSERVICE\user-service\user-service\src\main\java\com\microservice\user\UserServiceApplication.java

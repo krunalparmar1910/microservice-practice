@@ -1,0 +1,11 @@
+com\microservice\user\service\UserDetailService.class
+com\microservice\user\controller\UserDetailController.class
+com\microservice\user\external\RatingClient.class
+com\microservice\user\entity\Hotel.class
+com\microservice\user\entity\Rating.class
+com\microservice\user\impl\UserDetailServiceImpl.class
+com\microservice\user\UserServiceApplication.class
+com\microservice\user\repository\UserDetailRepository.class
+com\microservice\user\entity\UserDetails.class
+com\microservice\user\config\ApiClient.class
+com\microservice\user\external\HotelClient.class

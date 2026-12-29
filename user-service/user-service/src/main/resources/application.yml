@@ -1,0 +1,74 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: user-service
+  config:
+    import: "optional:configserver:http://localhost:8085"
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/microservice_user
+    driver-class-name: org.postgresql.Driver
+    username: postgres
+    password: openpgpwd
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    show-sql: false
+
+resilience4j:
+  circuitbreaker:
+    instances:
+      ratingHotelBreaker:
+        registerHealthIndicator: true   # Exposes this circuit breaker's state (CLOSED/OPEN/HALF_OPEN) in /actuator/health
+        eventConsumerBufferSize: 10000
+        minimumNumberOfCalls: 5   # Minimum calls required before calculating failure rate (prevents opening on 1 single failure)
+        failureRateThreshold: 50    # Open if >= 50% of calls fail
+        waitDurationInOpenState: 6s    # Stay OPEN for 6s before HALF_OPEN
+        permittedNumberOfCallsInHalfOpenState: 3    # (2/2 succeed -> CLOSED | >=50% fail -> back to OPEN)
+        automaticTransitionFromOpenToHalfOpenEnabled: true
+        slidingWindowSize: 10000   # Size of the window: tracks the most recent 10 calls (since type is COUNT_BASED)
+        slidingWindowType: COUNT_BASED    # COUNT_BASED = last N calls | TIME_BASED = calls in the last N seconds
+
+  retry:
+    instances:
+      ratingHotelService:
+        max-attempts: 3
+        wait-duration: 10s
+
+  ratelimiter:
+    instances:
+      userRateLimiter:
+        limit-refresh-period: 4s
+        limit-for-period: 2
+        timeout-duration: 10s
+
+  bulkhead:
+    instances:
+      userBulkHead:
+        maxConcurrentCalls: 5            # Max 3 concurrent calls to Payment
+        maxWaitDuration: 0ms
+
+management:
+  health:
+    circuitbreakers:
+      enabled: true
+
+  endpoints:
+    web:
+      exposure:
+        include: health,circuitbreakers,circuitbreakerevents,bulkheads
+
+  endpoint:
+    health:
+      show-details: always
+
+#eureka:
+#  client:
+#    service-url:
+#      defaultZone: http://localhost:8761/eureka/
+#  instance:
+#    prefer-ip-address: true
+#    instance-id: ${spring.application.name}:${random.value}

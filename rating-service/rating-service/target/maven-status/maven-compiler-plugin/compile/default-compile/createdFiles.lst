@@ -1,0 +1,7 @@
+com\microservice\rating\impl\RatingServiceImpl.class
+com\microservice\rating\service\RatingService.class
+com\microservice\rating\repository\RatingRepository.class
+com\microservice\rating\entity\Hotel.class
+com\microservice\rating\entity\Rating.class
+com\microservice\rating\RatingServiceApplication.class
+com\microservice\rating\controller\RatingController.class

@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1138.7496666666666 1459.2" width="1138.7496666666666" height="1459.2" style="--bg:#18181B;--fg:#F4F4F5;--line:#71717A;--muted:#A1A1AA;--surface:#27272A;--border:#3F3F46;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<g class="subgraph" data-id="Infra" data-label="Infrastructure &amp; Discovery">
+  <rect x="428.64899999999994" y="400.5" width="426.582" height="317.7" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="428.64899999999994" y="400.5" width="426.582" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="440.64899999999994" y="414.5" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Infrastructure &amp; Discovery</text>
+</g>
+<g class="subgraph" data-id="Core" data-label="Core Business Microservices">
+  <rect x="384.20316666666656" y="846.5" width="451.0131666666666" height="384.90000000000003" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="384.20316666666656" y="846.5" width="451.0131666666666" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="396.20316666666656" y="860.5" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Core Business Microservices</text>
+</g>
+<g class="subgraph" data-id="DB" data-label="PostgreSQL (Database-per-Service)">
+  <rect x="340.65741666666645" y="1291.4" width="562.8610000000001" height="127.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="340.65741666666645" y="1291.4" width="562.8610000000001" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="352.65741666666645" y="1305.4" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">PostgreSQL (Database-per-Service)</text>
+</g>
+<polyline class="edge" data-from="Client" data-to="Gateway" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="HTTP GET :8084/users/{userId}" points="939.5251666666666,76.9 939.5251666666665,193.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Config" data-to="Gateway" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="1. Serves eureka.client.defaultZone
+(local startup)" points="579.6423333333333,515.2 579.6423333333333,527.2 632.153,527.2 632.1529999999999,736.2 942.6076666666665,736.2 942.6076666666665,299.9 939.5251666666665,299.9 939.5251666666665,263.9" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Config" data-to="User" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="1. Serves shared config" points="498.64633333333336,515.2 498.64633333333336,527.2 478.1476666666667,527.2 478.1476666666666,760.2 533.3239999999998,760.2 533.3239999999998,828.5 620.6899999999999,828.5 620.6899999999999,926.5" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Config" data-to="Hotel" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="1. Serves shared config" points="471.6476666666667,515.2 471.6476666666667,527.2 458.1483333333333,527.2 458.14833333333326,760.2 402.9719999999999,760.2 402.9719999999999,828.5 432.1236666666665,828.5 432.12366666666657,1108.7 451.48349999999994,1108.7 451.48349999999994,1144.7" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Config" data-to="Rating" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="1. Serves shared config" points="525.645,515.2 525.645,539.2 498.147,539.2 498.14699999999993,748.2 754.3039999999999,748.2 754.3039999999999,828.5 809.2163333333332,828.5 809.2163333333333,914.5 813.7163333333333,914.5 813.7163333333333,1108.7 738.4479999999999,1108.7 738.4479999999999,1144.7" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Gateway" data-to="Eureka" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="Registers &amp; fetches registry" points="862.3476666666664,263.9 862.3476666666664,299.9 773.8716666666666,299.9 773.8716666666666,631.5" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="User" data-to="Eureka" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="Registers &amp; fetches registry" points="698.3610666666666,1014.1 698.3610666666666,1026.1 800.7163333333332,1026.1 800.7163333333332,1261.4 972.4945833333331,1261.4 972.4945833333331,1261.4 917.8169166666665,1261.4 917.8169166666665,382.50000000000006 806.5513333333332,382.50000000000006 806.5513333333332,631.5" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Rating" data-to="Eureka" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="Registers &amp; fetches registry" points="686.1796666666665,1215.4 686.1796666666665,1273.4 110,1273.4 110,370.5 741.1919999999999,370.5 741.1919999999999,631.5" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Hotel" data-to="Eureka" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="Registers &amp; fetches registry" points="451.4834999999999,1215.4 451.4834999999999,1249.4 261.7359999999999,1249.4 261.7359999999999,382.50000000000006 708.5123333333332,382.50000000000006 708.5123333333332,631.5" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Gateway" data-to="User" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="lb://USER-SERVICE
+GET /users/{userId}" points="1016.7026666666665,263.9 1016.7026666666665,299.9 1039.2016666666664,299.9 1039.2016666666664,828.5 819.2163333333332,828.5 819.2163333333332,902.5 676.1693333333332,902.5 676.1693333333332,926.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="User" data-to="UserDB" data-style="solid" data-arrow-start="true" data-arrow-end="true" points="631.7858666666666,1014.1 631.7858666666666,1026.1 610.6796666666665,1026.1 610.6796666666665,1261.4 619.1239166666664,1261.4 619.1239166666664,1335.4" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="Rating" data-to="RatingDB" data-style="solid" data-arrow-start="true" data-arrow-end="true" points="738.4479999999999,1215.4 738.4479999999999,1273.4 806.5224166666665,1273.4 806.5224166666665,1335.4" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="Hotel" data-to="HotelDB" data-style="solid" data-arrow-start="true" data-arrow-end="true" points="502.7638333333332,1215.4 502.7638333333332,1261.4 434.6894166666665,1261.4 434.6894166666665,1335.4" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="Config" data-to="Eureka" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="Registers with Eureka" points="552.6436666666666,515.2 552.6436666666666,527.2 566.1469999999999,527.2 566.1469999999999,595.5 675.8326666666666,595.5 675.8326666666666,631.5" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="User" data-to="Rating" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Feign: RATING-SERVICE
+GET /rating/user/{userId}" points="665.0734666666665,1014.1 665.0734666666665,1026.1 686.1796666666665,1026.1 686.1796666666665,1144.7" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="User" data-to="Hotel" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Feign: HOTEL-SERVICE
+GET /hotels/{hotelId} (per rating)" points="598.4982666666665,1014.1 598.4982666666665,1026.1 522.1236666666665,1026.1 522.1236666666665,1108.7 502.7638333333332,1108.7 502.7638333333332,1144.7" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="Client" data-to="Gateway" data-label="HTTP GET :8084/users/{userId}">
+  <rect x="855.0251666666665" y="119.9" width="168.526" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="939.2881666666665" y="135.05" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">HTTP GET :8084/users/{userId}</text>
+</g>
+<g class="edge-label" data-from="Config" data-to="Gateway" data-label="1. Serves eureka.client.defaultZone
+(local startup)">
+  <rect x="851.6076666666665" y="306.9" width="181.59399999999997" height="44.6" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="942.4046666666666" y="329.2" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)"><tspan x="942.4046666666666" dy="-3.3000000000000007">1. Serves eureka.client.defaultZone</tspan><tspan x="942.4046666666666" dy="14.3">(local startup)</tspan></text>
+</g>
+<g class="edge-label" data-from="Config" data-to="User" data-label="1. Serves shared config">
+  <rect x="469.824" y="767.2" width="126.35199999999999" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="533" y="782.35" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">1. Serves shared config</text>
+</g>
+<g class="edge-label" data-from="Config" data-to="Hotel" data-label="1. Serves shared config">
+  <rect x="339.472" y="767.2" width="126.35199999999999" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="402.64799999999997" y="782.35" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">1. Serves shared config</text>
+</g>
+<g class="edge-label" data-from="Config" data-to="Rating" data-label="1. Serves shared config">
+  <rect x="690.8039999999999" y="767.2" width="126.35199999999999" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="753.9799999999999" y="782.35" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">1. Serves shared config</text>
+</g>
+<g class="edge-label" data-from="Gateway" data-to="Eureka" data-label="Registers &amp; fetches registry">
+  <rect x="699.8716666666667" y="321.2" width="147.736" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="773.7396666666666" y="336.34999999999997" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Registers &amp; fetches registry</text>
+</g>
+<g class="edge-label" data-from="User" data-to="Eureka" data-label="Registers &amp; fetches registry">
+  <rect x="843.8169166666667" y="791.2" width="147.736" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="917.6849166666666" y="806.35" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Registers &amp; fetches registry</text>
+</g>
+<g class="edge-label" data-from="Rating" data-to="Eureka" data-label="Registers &amp; fetches registry">
+  <rect x="36" y="1236.1000000000001" width="147.736" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="109.868" y="1251.2500000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Registers &amp; fetches registry</text>
+</g>
+<g class="edge-label" data-from="Hotel" data-to="Eureka" data-label="Registers &amp; fetches registry">
+  <rect x="187.736" y="1212.1000000000001" width="147.736" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="261.604" y="1227.2500000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Registers &amp; fetches registry</text>
+</g>
+<g class="edge-label" data-from="Gateway" data-to="User" data-label="lb://USER-SERVICE
+GET /users/{userId}">
+  <rect x="982.7016666666666" y="744.6" width="112.09600000000002" height="44.6" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1038.7496666666666" y="766.9" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)"><tspan x="1038.7496666666666" dy="-3.3000000000000007">lb://USER-SERVICE</tspan><tspan x="1038.7496666666666" dy="14.3">GET /users/{userId}</tspan></text>
+</g>
+<g class="edge-label" data-from="Config" data-to="Eureka" data-label="Registers with Eureka">
+  <rect x="505.1469999999999" y="558.2" width="121.006" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="565.6499999999999" y="573.35" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Registers with Eureka</text>
+</g>
+<g class="edge-label" data-from="User" data-to="Rating" data-label="Feign: RATING-SERVICE
+GET /rating/user/{userId}">
+  <rect x="617.6796666666665" y="1057.1000000000001" width="136.45000000000002" height="44.6" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="685.9046666666666" y="1079.4" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)"><tspan x="685.9046666666666" dy="-3.3000000000000007">Feign: RATING-SERVICE</tspan><tspan x="685.9046666666666" dy="14.3">GET /rating/user/{userId}</tspan></text>
+</g>
+<g class="edge-label" data-from="User" data-to="Hotel" data-label="Feign: HOTEL-SERVICE
+GET /hotels/{hotelId} (per rating)">
+  <rect x="439.1236666666665" y="1057.1000000000001" width="165.556" height="44.6" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="521.9016666666665" y="1079.4" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)"><tspan x="521.9016666666665" dy="-3.3000000000000007">Feign: HOTEL-SERVICE</tspan><tspan x="521.9016666666665" dy="14.3">GET /hotels/{hotelId} (per rating)</tspan></text>
+</g>
+<g class="node" data-id="Client" data-label="Client (Browser / Postman / curl)" data-shape="rectangle">
+  <rect x="826.2956666666665" y="40" width="226.45899999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="939.5251666666666" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Client (Browser / Postman / curl)</text>
+</g>
+<g class="node" data-id="Gateway" data-label="API Gateway (Spring Cloud Gateway WebFlux)
+:8084
+Routes: /users/&lt;b&gt; , /hotels/&lt;/b&gt; , /rating/**" data-shape="rectangle">
+  <rect x="785.1701666666664" y="193.2" width="308.71" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="939.5251666666665" y="228.54999999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="939.5251666666665" dy="-12.350000000000001">API Gateway (Spring Cloud Gateway WebFlux)</tspan><tspan x="939.5251666666665" dy="16.900000000000002">:8084</tspan><tspan x="939.5251666666665" dy="16.900000000000002">Routes: /users/<tspan font-weight="bold"> , /hotels/</tspan> , /rating/**</tspan></text>
+</g>
+<g class="node" data-id="Config" data-label="Config Server
+:8085
+(config-server-repo)" data-shape="rectangle">
+  <rect x="444.64899999999994" y="444.5" width="161.99200000000002" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="525.645" y="479.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="525.645" dy="-12.350000000000001">Config Server</tspan><tspan x="525.645" dy="16.900000000000002">:8085</tspan><tspan x="525.645" dy="16.900000000000002">(config-server-repo)</tspan></text>
+</g>
+<g class="node" data-id="Eureka" data-label="Service Registry (Eureka)
+:8761
+(eureka-server)" data-shape="rectangle">
+  <rect x="643.1529999999999" y="631.5" width="196.078" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="741.1919999999999" y="666.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="741.1919999999999" dy="-12.350000000000001">Service Registry (Eureka)</tspan><tspan x="741.1919999999999" dy="16.900000000000002">:8761</tspan><tspan x="741.1919999999999" dy="16.900000000000002">(eureka-server)</tspan></text>
+</g>
+<g class="node" data-id="User" data-label="User Service
+:8081
+(USER-SERVICE)
+@EnableFeignClients" data-shape="rectangle">
+  <rect x="565.2106666666666" y="926.5" width="166.438" height="87.60000000000001" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="648.4296666666667" y="970.3" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="648.4296666666667" dy="-20.8">User Service</tspan><tspan x="648.4296666666667" dy="16.900000000000002">:8081</tspan><tspan x="648.4296666666667" dy="16.900000000000002">(USER-SERVICE)</tspan><tspan x="648.4296666666667" dy="16.900000000000002">@EnableFeignClients</tspan></text>
+</g>
+<g class="node" data-id="Rating" data-label="Rating Service
+:8083
+(RATING-SERVICE)" data-shape="rectangle">
+  <rect x="633.9113333333332" y="1144.7" width="156.80499999999995" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="712.3138333333332" y="1180.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="712.3138333333332" dy="-12.350000000000001">Rating Service</tspan><tspan x="712.3138333333332" dy="16.900000000000002">:8083</tspan><tspan x="712.3138333333332" dy="16.900000000000002">(RATING-SERVICE)</tspan></text>
+</g>
+<g class="node" data-id="Hotel" data-label="Hotel Service
+:8082
+(HOTEL-SERVICE)" data-shape="rectangle">
+  <rect x="400.20316666666656" y="1144.7" width="153.84099999999995" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="477.1236666666665" y="1180.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="477.1236666666665" dy="-12.350000000000001">Hotel Service</tspan><tspan x="477.1236666666665" dy="16.900000000000002">:8082</tspan><tspan x="477.1236666666665" dy="16.900000000000002">(HOTEL-SERVICE)</tspan></text>
+</g>
+<g class="node" data-id="UserDB" data-label="microservice_user
+(table: user_details)" data-shape="cylinder">
+  <rect x="540.7214166666665" y="1342.4" width="156.805" height="53.80000000000001" fill="var(--_node-fill)" stroke="none" />
+  <line x1="540.7214166666665" y1="1342.4" x2="540.7214166666665" y2="1396.2" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="697.5264166666666" y1="1342.4" x2="697.5264166666666" y2="1396.2" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <ellipse cx="619.1239166666666" cy="1396.2" rx="78.4025" ry="7" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <ellipse cx="619.1239166666666" cy="1342.4" rx="78.4025" ry="7" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="619.1239166666666" y="1369.3000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="619.1239166666666" dy="-3.9000000000000012">microservice_user</tspan><tspan x="619.1239166666666" dy="16.900000000000002">(table: user_details)</tspan></text>
+</g>
+<g class="node" data-id="RatingDB" data-label="microservice_rating" data-shape="cylinder">
+  <rect x="725.5264166666665" y="1342.4" width="161.99200000000002" height="36.900000000000006" fill="var(--_node-fill)" stroke="none" />
+  <line x1="725.5264166666665" y1="1342.4" x2="725.5264166666665" y2="1379.3000000000002" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="887.5184166666666" y1="1342.4" x2="887.5184166666666" y2="1379.3000000000002" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <ellipse cx="806.5224166666665" cy="1379.3000000000002" rx="80.99600000000001" ry="7" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <ellipse cx="806.5224166666665" cy="1342.4" rx="80.99600000000001" ry="7" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="806.5224166666665" y="1360.8500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">microservice_rating</text>
+</g>
+<g class="node" data-id="HotelDB" data-label="microservice_hotel" data-shape="cylinder">
+  <rect x="356.65741666666645" y="1342.4" width="156.06400000000002" height="36.900000000000006" fill="var(--_node-fill)" stroke="none" />
+  <line x1="356.65741666666645" y1="1342.4" x2="356.65741666666645" y2="1379.3000000000002" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="512.7214166666665" y1="1342.4" x2="512.7214166666665" y2="1379.3000000000002" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <ellipse cx="434.6894166666665" cy="1379.3000000000002" rx="78.03200000000001" ry="7" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <ellipse cx="434.6894166666665" cy="1342.4" rx="78.03200000000001" ry="7" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="434.6894166666665" y="1360.8500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">microservice_hotel</text>
+</g>
+</svg>
