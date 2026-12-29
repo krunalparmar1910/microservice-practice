@@ -1,0 +1,7 @@
+eureka:
+  client:
+    service-url:
+      defaultZone: http://10.10.10.37:8761/eureka/
+  instance:
+    prefer-ip-address: true
+#    instance-id: ${spring.application.name}:${random.value}
